@@ -1,0 +1,64 @@
+/* 6_blackjack_game styles */
+
+body {
+    background-image: url("images/table.png");
+    background-size: cover;  
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Rye", serif;;
+    font-size: 100px;
+    color: #ffc300;
+
+    text-shadow: 10px 10px 2px black;
+}
+
+h1:hover {
+    color: #000000;
+
+    text-shadow: 10px 10px 10px #ffc300;
+}
+
+p {
+    font-size: 35px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+}
+
+#message-el {
+    font-style: italic;
+
+}
+
+button {
+    width: 400px;
+    height: 60px;
+    /* padding: 11px 60px; */
+
+    font-family:'Lucida Sans', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+
+    color: #2a642b;
+    background-color: #efbd17;
+
+    border: none;
+    border-radius: 7px;
+
+    box-shadow: 0px 0px 10px #efbd17;
+
+    margin: 0px 0px 12px 0px;
+
+}
+
+.btn-div {
+    margin: 40px 0px 0px 0px;
+    display: flex;
+    flex-direction: column;
+}
