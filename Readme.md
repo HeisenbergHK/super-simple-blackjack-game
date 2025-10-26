@@ -2,6 +2,8 @@
 
 A fun, beginner-friendly blackjack game built with vanilla HTML, CSS, and JavaScript! 🎰
 
+![Game Demo](images/demo-img.png)
+
 ## 🎮 How to Play
 
 1. Click **START GAME** to get your first two cards
